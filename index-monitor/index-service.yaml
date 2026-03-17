@@ -1,0 +1,21 @@
+# index-service.yml - 指数服务专属配置
+server:
+  port: 8082
+
+index:
+  monitor:
+    enabled: true
+    indices: 000001.SH,000300.SH,000905.SH
+    trading-sessions: 09:30-11:30,13:00-15:00
+
+logging:
+  file:
+    name: logs/index-service.log
+
+# Feign客户端配置
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 5000

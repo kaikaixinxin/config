@@ -1,0 +1,17 @@
+# user-service.yml - 用户服务专属配置
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:sqlite:user.db
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+logging:
+  file:
+    name: logs/user-service.log

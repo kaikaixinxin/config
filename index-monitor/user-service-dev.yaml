@@ -1,0 +1,7 @@
+# user-service-dev.yml - 用户服务开发环境配置
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:sqlite:user-dev.db
